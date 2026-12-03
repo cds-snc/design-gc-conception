@@ -4,8 +4,7 @@
 
 This repository provides some information and documentation about the work being done by the design system team.
 The team consists of folks from 
-- the Digital Transformation Office at the Treasury Board Secretariat
-- the Principal Publisher at Service Canada
+- the Canada.ca Experience Office and the Principal Publisher at Service Canada
 - the Canadian Digital Service
 
 Work in progress: This repository will include the roadmap for the project and any relevant information for future guidance and onboarding.
@@ -24,8 +23,7 @@ The GC Design System product team will bring together the enterprise-wide leads 
 
 Ce dépôt contient l'information et la documentation sur le travail de l'équipe du système de conception.
 L'équipe est formée de membres des équipes :
-- du Bureau de la transformation numérique au Secrétariat du conseil du trésor
-- de l'Éditeur principal à Service Canada
+- du Bureau de l'expérience Canada.ca et de l'Éditeur principal à Service Canada
 - du Service numérique canadien
 
 En développement : Ce dépôt incluera la feuille de route du projet ainsi que de l'information pertinente pour l'orientation et l'adoption future.
